@@ -1,297 +1,403 @@
-﻿#EXTM3U x-tvg-url="http://kbs17.cn:2232/epg/t.xml.gz"
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV1.png" group-title="央视频道",CCTV1
-http://192.168.1.200:4022/udp/239.45.3.145:5140
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV2.png" group-title="央视频道",CCTV2
-http://192.168.1.200:4022/udp/239.45.0.1:5140
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV3.png" group-title="央视频道",CCTV3
-http://192.168.1.200:4022/udp/239.45.1.68:5140
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV4.png" group-title="央视频道",CCTV4
-http://192.168.1.200:4022/udp/239.45.0.2:5140
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV5.png" group-title="央视频道",CCTV5
-http://192.168.1.200:4022/udp/239.45.1.69:5140
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV5+.png" group-title="央视频道",CCTV5+
-http://192.168.1.200:4022/udp/239.45.0.34:5140
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV6.png" group-title="央视频道",CCTV6
-http://192.168.1.200:4022/udp/239.45.1.70:5140
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV7.png" group-title="央视频道",CCTV7
-http://192.168.1.200:4022/udp/239.45.3.56:5140
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV8.png" group-title="央视频道",CCTV8
-http://192.168.1.200:4022/udp/239.45.1.71:5140
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV9.png" group-title="央视频道",CCTV9
-http://192.168.1.200:4022/udp/239.45.3.4:5140
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV10.png" group-title="央视频道",CCTV10
-http://192.168.1.200:4022/udp/239.45.3.8:5140
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV11.png" group-title="央视频道",CCTV11
-http://192.168.1.200:4022/udp/239.45.0.18:5140
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV12.png" group-title="央视频道",CCTV12
-http://192.168.1.200:4022/udp/239.45.3.10:5140
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV13.png" group-title="央视频道",CCTV13
-http://192.168.1.200:4022/udp/239.45.0.19:5140
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV14.png" group-title="央视频道",CCTV14
-http://192.168.1.200:4022/udp/239.45.3.23:5140
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV15.png" group-title="央视频道",CCTV15
-http://192.168.1.200:4022/udp/239.45.0.20:5140
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV16.png" group-title="央视频道",CCTV16
-http://192.168.1.200:4022/udp/239.45.0.12:5140
-#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV17.png" group-title="央视频道",CCTV17
-http://192.168.1.200:4022/udp/239.45.3.52:5140
-#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CCTV4K.png" group-title="央视频道",CCTV4K
-http://192.168.1.200:4022/udp/239.45.0.55:5140
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="http://kbs17.cn:2232/epg/data/icon/风云足球.png" group-title="央视频道",风云足球
-http://192.168.1.200:4022/rtp/239.45.0.43:5140
-#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-logo="http://kbs17.cn:2232/epg/data/icon/风云足球.png" group-title="央视频道",风云足球
-http://192.168.1.200:4022/rtp/239.45.1.75:5140
-#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-logo="http://kbs17.cn:2232/epg/data/icon/风云剧场.png" group-title="央视频道",风云剧场
-http://192.168.1.200:4022/rtp/239.45.0.50:5140
-#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="http://kbs17.cn:2232/epg/data/icon/风云音乐.png" group-title="央视频道",风云音乐
-http://192.168.1.200:4022/rtp/239.45.0.52:5140
-#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="http://kbs17.cn:2232/epg/data/icon/怀旧剧场.png" group-title="央视频道",怀旧剧场
-http://192.168.1.200:4022/rtp/239.45.0.49:5140
-#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-logo="http://kbs17.cn:2232/epg/data/icon/第一剧场.png" group-title="央视频道",第一剧场
-http://192.168.1.200:4022/rtp/239.45.0.51:5140
-#EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-logo="http://kbs17.cn:2232/epg/data/icon/央视台球.png" group-title="央视频道",央视台球
-http://192.168.1.200:4022/rtp/239.45.0.44:5140
-#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="http://kbs17.cn:2232/epg/data/icon/兵器科技.png" group-title="央视频道",兵器科技
-http://192.168.1.200:4022/rtp/239.45.0.45:5140
-#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-logo="http://kbs17.cn:2232/epg/data/icon/兵器科技.png" group-title="央视频道",兵器科技
-http://192.168.1.200:4022/rtp/239.45.1.74:5140
-#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-logo="http://kbs17.cn:2232/epg/data/icon/世界地理.png" group-title="央视频道",世界地理
-http://192.168.1.200:4022/rtp/239.45.0.46:5140
-#EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-logo="http://kbs17.cn:2232/epg/data/icon/女性时尚.png" group-title="央视频道",女性时尚
-http://192.168.1.200:4022/rtp/239.45.0.47:5140
-#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="http://kbs17.cn:2232/epg/data/icon/高尔夫网球.png" group-title="央视频道",高尔夫网球
-http://192.168.1.200:4022/rtp/239.45.0.48:5140
-#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-logo="http://kbs17.cn:2232/epg/data/icon/高尔夫网球.png" group-title="央视频道",高尔夫网球
-http://192.168.1.200:4022/rtp/239.45.1.72:5140
-#EXTINF:-1 tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-logo="http://kbs17.cn:2232/epg/data/icon/央视文化精品.png" group-title="央视频道",央视文化精品
-http://192.168.1.200:4022/rtp/239.45.0.53:5140
-#EXTINF:-1 tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-logo="http://kbs17.cn:2232/epg/data/icon/央视文化精品.png" group-title="央视频道",央视文化精品
-http://192.168.1.200:4022/rtp/239.45.1.17:5140
-#EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-logo="http://kbs17.cn:2232/epg/data/icon/电视指南.png" group-title="央视频道",电视指南
-http://192.168.1.200:4022/rtp/239.45.1.73:5140
-#EXTINF:-1 tvg-id="上视新闻" tvg-name="上视新闻" tvg-logo="http://kbs17.cn:2232/epg/data/icon/上视新闻.png" group-title="本市频道",上视新闻
-http://192.168.1.200:4022/udp/239.45.3.209:5140
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/东方卫视.png" group-title="本市频道",东方卫视
-http://192.168.1.200:4022/udp/239.45.3.146:5140
-#EXTINF:-1 tvg-id="上海都市" tvg-name="上海都市" tvg-logo="http://kbs17.cn:2232/epg/data/icon/上海都市.png" group-title="本市频道",上海都市
-http://192.168.1.200:4022/udp/239.45.3.236:5140
-#EXTINF:-1 tvg-id="上海纪实" tvg-name="上海纪实" tvg-logo="http://kbs17.cn:2232/epg/data/icon/上海纪实.png" group-title="本市频道",上海纪实
-http://192.168.1.200:4022/udp/239.45.3.212:5140
-#EXTINF:-1 tvg-id="东方影视" tvg-name="东方影视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/东方影视.png" group-title="本市频道",东方影视
-http://192.168.1.200:4022/udp/239.45.3.237:5140
-#EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="http://kbs17.cn:2232/epg/data/icon/第一财经.png" group-title="本市频道",第一财经
-http://192.168.1.200:4022/udp/239.45.3.211:5140
-#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="http://kbs17.cn:2232/epg/data/icon/东方财经.png" group-title="本市频道",东方财经
-http://192.168.1.200:4022/udp/239.45.0.17:5140
-#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/五星体育.png" group-title="本市频道",五星体育
-http://192.168.1.200:4022/udp/239.45.3.210:5140
-#EXTINF:-1 tvg-id="哈哈炫动" tvg-name="哈哈炫动" tvg-logo="http://kbs17.cn:2232/epg/data/icon/哈哈炫动.png" group-title="本市频道",哈哈炫动
-http://192.168.1.200:4022/udp/239.45.1.55:5140
-#EXTINF:-1 tvg-id="上视外语" tvg-name="上视外语" group-title="本市频道",上视外语
-http://192.168.1.200:4022/udp/239.45.1.127:5140
-#EXTINF:-1 tvg-id="上海都市剧场" tvg-name="上海都市剧场" tvg-logo="http://kbs17.cn:2232/epg/data/icon/上海都市.png" group-title="本市频道",上海都市剧场
-http://192.168.1.200:4022/udp/239.45.3.136:5140
-#EXTINF:-1 tvg-id="欢笑剧场" tvg-name="欢笑剧场" tvg-logo="http://kbs17.cn:2232/epg/data/icon/欢笑剧场.png" group-title="本市频道",欢笑剧场
-http://192.168.1.200:4022/udp/239.45.1.4:5140
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="http://kbs17.cn:2232/epg/data/icon/卡酷少儿.png" group-title="本市频道",卡酷少儿
-http://192.168.1.200:4022/udp/239.45.0.8:5140
-#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="http://kbs17.cn:2232/epg/data/icon/动漫秀场.png" group-title="本市频道",动漫秀场
-http://192.168.1.200:4022/udp/239.45.3.134:5140
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="http://kbs17.cn:2232/epg/data/icon/生活时尚.png" group-title="本市频道",生活时尚
-http://192.168.1.200:4022/udp/239.45.3.132:5140
-#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="http://kbs17.cn:2232/epg/data/icon/游戏风云.png" group-title="本市频道",游戏风云
-http://192.168.1.200:4022/udp/239.45.3.131:5140
-#EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="http://kbs17.cn:2232/epg/data/icon/上海教育.png" group-title="本市频道",上海教育
-http://192.168.1.200:4022/udp/239.45.0.13:5140
-#EXTINF:-1 tvg-id="七彩戏剧" tvg-name="七彩戏剧" tvg-logo="http://kbs17.cn:2232/epg/data/icon/七彩戏剧.png" group-title="本市频道",七彩戏剧
-http://192.168.1.200:4022/udp/239.45.0.16:5140
-#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="http://kbs17.cn:2232/epg/data/icon/法治天地.png" group-title="本市频道",法治天地
-http://192.168.1.200:4022/udp/239.45.1.46:5140
-#EXTINF:-1 tvg-id="浦东频道" tvg-name="浦东频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/浦东.png" group-title="本市频道",浦东频道
-http://192.168.1.200:4022/udp/239.45.3.248:5140
-#EXTINF:-1 tvg-id="崇明电视" tvg-name="崇明电视" group-title="本市频道",崇明电视
-http://192.168.1.200:4022/udp/239.45.1.54:5140
-#EXTINF:-1 tvg-id="嘉定频道" tvg-name="嘉定频道" group-title="本市频道",嘉定频道
-http://192.168.1.200:4022/udp/239.45.3.185:5140
-#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="http://kbs17.cn:2232/epg/data/icon/金色学堂.png" group-title="本市频道",金色学堂
-http://192.168.1.200:4022/udp/239.45.0.9:5140
-#EXTINF:-1 tvg-id="健康人生" tvg-name="健康人生" group-title="本市频道",健康人生
-http://192.168.1.200:4022/udp/239.45.3.214:5140
-#EXTINF:-1 tvg-id="超级体育" tvg-name="超级体育" tvg-logo="http://kbs17.cn:2232/epg/data/icon/BESTV超级体育.png" group-title="本市频道",百事通超级体育
-http://192.168.1.200:4022/udp/239.45.3.139:5140
-#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV4" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CETV4.png" group-title="本市频道",CETV4
-http://192.168.1.200:4022/udp/239.45.0.21:5140
-#EXTINF:-1 tvg-id="乐游" tvg-name="乐游" tvg-logo="http://kbs17.cn:2232/epg/data/icon/乐游.png" group-title="本市频道",乐游
-http://192.168.1.200:4022/udp/239.45.3.135:5140
-#EXTINF:-1 tvg-id="中国教育1台" tvg-name="中国教育1台" tvg-logo="http://kbs17.cn:2232/epg/data/icon/中国教育1.png" group-title="本市频道",中国教育1台
-http://192.168.1.200:4022/udp/239.45.1.125:5140
-#EXTINF:-1 tvg-id="中国教育2台" tvg-name="中国教育2台" tvg-logo="http://kbs17.cn:2232/epg/data/icon/中国教育2.png" group-title="本市频道",中国教育2台
-http://192.168.1.200:4022/udp/239.45.1.52:5140
-#EXTINF:-1 tvg-id="中国教育4台" tvg-name="中国教育4台" tvg-logo="http://kbs17.cn:2232/epg/data/icon/中国教育4.png" group-title="本市频道",中国教育4台
-http://192.168.1.200:4022/udp/239.45.0.21:5140
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/浙江卫视.png" group-title="卫视频道",浙江卫视
-http://192.168.1.200:4022/udp/239.45.3.178:5140
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/江苏卫视.png" group-title="卫视频道",江苏卫视
-http://192.168.1.200:4022/udp/239.45.3.177:5140
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/湖南卫视.png" group-title="卫视频道",湖南卫视
-http://192.168.1.200:4022/udp/239.45.3.228:5140
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/北京卫视.png" group-title="卫视频道",北京卫视
-http://192.168.1.200:4022/udp/239.45.3.229:5140
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/广东卫视.png" group-title="卫视频道",广东卫视
-http://192.168.1.200:4022/udp/239.45.3.230:5140
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/深圳卫视.png" group-title="卫视频道",深圳卫视
-http://192.168.1.200:4022/udp/239.45.3.231:5140
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/黑龙江卫视.png" group-title="卫视频道",黑龙江卫视
-http://192.168.1.200:4022/udp/239.45.3.232:5140
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/山东卫视.png" group-title="卫视频道",山东卫视
-http://192.168.1.200:4022/udp/239.45.3.238:5140
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/湖北卫视.png" group-title="卫视频道",湖北卫视
-http://192.168.1.200:4022/udp/239.45.3.239:5140
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/安徽卫视.png" group-title="卫视频道",安徽卫视
-http://192.168.1.200:4022/udp/239.45.1.120:5140
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/东南卫视.png" group-title="卫视频道",东南卫视
-http://192.168.1.200:4022/udp/239.45.1.121:5140
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/江西卫视.png" group-title="卫视频道",江西卫视
-http://192.168.1.200:4022/udp/239.45.1.122:5140
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/辽宁卫视.png" group-title="卫视频道",辽宁卫视
-http://192.168.1.200:4022/udp/239.45.1.123:5140
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/天津卫视.png" group-title="卫视频道",天津卫视
-http://192.168.1.200:4022/udp/239.45.1.124:5140
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/四川卫视.png" group-title="卫视频道",四川卫视
-http://192.168.1.200:4022/udp/239.45.1.83:5140
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/重庆卫视.png" group-title="卫视频道",重庆卫视
-http://192.168.1.200:4022/udp/239.45.1.84:5140
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/贵州卫视.png" group-title="卫视频道",贵州卫视
-http://192.168.1.200:4022/udp/239.45.1.80:5140
-#EXTINF:-1 tvg-id="旅游卫视" tvg-name="旅游卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/旅游卫视.png" group-title="卫视频道",旅游卫视
-http://192.168.1.200:4022/udp/239.45.1.81:5140
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/河北卫视.png" group-title="卫视频道",河北卫视
-http://192.168.1.200:4022/udp/239.45.1.44:5140
-#EXTINF:-1 tvg-id="记实科教" tvg-name="记实科教" group-title="卫视频道",记实科教
-http://192.168.1.200:4022/udp/239.45.1.14:5140
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/广西卫视.png" group-title="卫视频道",广西卫视
-http://192.168.1.200:4022/udp/239.45.0.5:5140
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/吉林卫视.png" group-title="卫视频道",吉林卫视
-http://192.168.1.200:4022/udp/239.45.0.6:5140
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/山西卫视.png" group-title="卫视频道",山西卫视
-http://192.168.1.200:4022/udp/239.45.1.229:5140
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/青海卫视.png" group-title="卫视频道",青海卫视
-http://192.168.1.200:4022/udp/239.45.1.230:5140
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/西藏卫视.png" group-title="卫视频道",西藏卫视
-http://192.168.1.200:4022/udp/239.45.1.231:5140
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/陕西卫视.png" group-title="卫视频道",陕西卫视
-http://192.168.1.200:4022/udp/239.45.1.232:5140
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/云南卫视.png" group-title="卫视频道",云南卫视
-http://192.168.1.200:4022/udp/239.45.0.4:5140
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/甘肃卫视.png" group-title="卫视频道",甘肃卫视
-http://192.168.1.200:4022/udp/239.45.0.15:5140
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/内蒙古卫视.png" group-title="卫视频道",内蒙古卫视
-http://192.168.1.200:4022/udp/239.45.1.238:5140
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/河南卫视.png" group-title="卫视频道",河南卫视
-http://192.168.1.200:4022/udp/239.45.0.3:5140
-#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/新疆卫视.png" group-title="卫视频道",新疆卫视
-http://192.168.1.200:4022/udp/239.45.1.116:5140
-#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/兵团卫视.png" group-title="卫视频道",兵团卫视
-http://192.168.1.200:4022/udp/239.45.1.117:5140
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/三沙卫视.png" group-title="卫视频道",三沙卫视
-http://192.168.1.200:4022/udp/239.45.1.82:5140
-#EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/康巴卫视.png" group-title="卫视频道",康巴卫视
-http://192.168.1.200:4022/udp/239.45.1.251:5140
-#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CHC家庭影院.png" group-title="其它频道",CHC家庭影院
-http://192.168.1.200:4022/rtp/239.45.0.40:5140
-#EXTINF:-1 tvg-id="CHC家庭影院" tvg-name="CHC家庭影院" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CHC家庭影院.png" group-title="其它频道",CHC家庭影院
-http://192.168.1.200:4022/rtp/239.45.1.22:5140
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CHC动作电影.png" group-title="其它频道",CHC动作电影
-http://192.168.1.200:4022/rtp/239.45.0.41:5140
-#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" tvg-logo="http://kbs17.cn:2232/epg/data/icon/CHC影迷电影.png" group-title="其它频道",CHC影迷电影
-http://192.168.1.200:4022/rtp/239.45.0.42:5140
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="http://kbs17.cn:2232/epg/data/icon/金鹰卡通.png" group-title="其它频道",金鹰卡通
-http://192.168.1.200:4022/udp/239.45.3.118:5140
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="http://kbs17.cn:2232/epg/data/icon/金鹰纪实.png" group-title="其它频道",金鹰纪实
-http://192.168.1.200:4022/udp/239.45.1.45:5140
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="http://kbs17.cn:2232/epg/data/icon/嘉佳卡通.png" group-title="其它频道",嘉佳卡通
-http://192.168.1.200:4022/udp/239.45.1.48:5140
-#EXTINF:-1 tvg-id="卡酷动画" tvg-name="卡酷动画" tvg-logo="http://kbs17.cn:2232/epg/data/icon/卡酷动画.png" group-title="其它频道",卡酷动画
-http://192.168.1.200:4022/udp/239.45.0.8:5140
-#EXTINF:-1 tvg-id="北京纪实" tvg-name="北京纪实" tvg-logo="http://kbs17.cn:2232/epg/data/icon/北京纪实.png" group-title="其它频道",北京纪实
-http://192.168.1.200:4022/udp/239.45.1.14:5140
-#EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="http://kbs17.cn:2232/epg/data/icon/中国天气.png" group-title="其它频道",中国天气
-http://192.168.1.200:4022/udp/239.45.1.47:5140
-#EXTINF:-1 tvg-id="陶瓷" tvg-name="陶瓷" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陶瓷.png" group-title="其它频道",陶瓷
-http://192.168.1.200:4022/udp/239.45.3.50:5140
-#EXTINF:-1 tvg-id="百事通4K电影" tvg-name="百事通4K电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/百事通.png" group-title="其它频道",百事通4K电影
-http://192.168.1.200:4022/udp/239.45.3.107:5140
-#EXTINF:-1 tvg-id="百事通4K纪实" tvg-name="百事通4K纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/百事通.png" group-title="其它频道",百事通4K纪实
-http://192.168.1.200:4022/udp/239.45.1.10:5140
-#EXTINF:-1 tvg-id="百事通4K儿童" tvg-name="百事通4K儿童" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/百事通.png" group-title="其它频道",百事通4K儿童
-http://192.168.1.200:4022/udp/239.45.1.1:5140
-#EXTINF:-1 tvg-id="家庭理财" tvg-name="家庭理财" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/家庭理财.png" group-title="其它频道",家庭理财
-http://192.168.1.200:4022/udp/239.45.0.14:5140
-#EXTINF:-1 tvg-id="新冠病毒" tvg-name="新冠病毒" group-title="其它频道",新冠病毒
-http://192.168.1.200:4022/udp/239.45.3.235:5140
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="http://kbs17.cn:2232/epg/data/icon/快乐垂钓.png" group-title="其它频道",快乐垂钓
-http://192.168.1.200:4022/udp/239.45.3.12:5140
-#EXTINF:-1 tvg-id="茶频道" tvg-name="茶频道" tvg-logo="http://kbs17.cn:2232/epg/data/icon/茶频道.png" group-title="其它频道",茶频道
-http://192.168.1.200:4022/udp/239.45.3.18:5140
-#EXTINF:-1 tvg-id="频道" tvg-name="频道" tvg-logo="http://kbs17.cn:2232/epg/data/icon/茶频道.png" group-title="其它频道",频道
-http://192.168.1.200:4022/udp/239.45.3.22:5140
-#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="http://kbs17.cn:2232/epg/data/icon/财富天下.png" group-title="其它频道",财富天下
-http://192.168.1.200:4022/udp/239.45.0.7:5140
-#EXTINF:-1 tvg-id="空中课堂一年级" tvg-name="空中课堂一年级" group-title="其它频道",空中课堂一年级
-http://192.168.1.200:4022/udp/239.45.1.28:5140
-#EXTINF:-1 tvg-id="空中课堂二年级" tvg-name="空中课堂二年级" group-title="其它频道",空中课堂二年级
-http://192.168.1.200:4022/udp/239.45.1.73:5140
-#EXTINF:-1 tvg-id="空中课堂三年级" tvg-name="空中课堂三年级" group-title="其它频道",空中课堂三年级
-http://192.168.1.200:4022/udp/239.45.1.75:5140
-#EXTINF:-1 tvg-id="空中课堂四年级" tvg-name="空中课堂四年级" group-title="其它频道",空中课堂四年级
-http://192.168.1.200:4022/udp/239.45.1.72:5140
-#EXTINF:-1 tvg-id="空中课堂五年级" tvg-name="空中课堂五年级" group-title="其它频道",空中课堂五年级
-http://192.168.1.200:4022/udp/239.45.1.32:5140
-#EXTINF:-1 tvg-id="空中课堂六年级" tvg-name="空中课堂六年级" group-title="其它频道",空中课堂六年级
-http://192.168.1.200:4022/udp/239.45.1.33:5140
-#EXTINF:-1 tvg-id="空中课堂七年级" tvg-name="空中课堂七年级" group-title="其它频道",空中课堂七年级
-http://192.168.1.200:4022/udp/239.45.1.34:5140
-#EXTINF:-1 tvg-id="空中课堂八年级" tvg-name="空中课堂八年级" group-title="其它频道",空中课堂八年级
-http://192.168.1.200:4022/udp/239.45.1.35:5140
-#EXTINF:-1 tvg-id="空中课堂九年级" tvg-name="空中课堂九年级" group-title="其它频道",空中课堂九年级
-http://192.168.1.200:4022/udp/239.45.1.36:5140
-#EXTINF:-1 tvg-id="空中课堂高一年级" tvg-name="空中课堂高一年级" group-title="其它频道",空中课堂高一年级
-http://192.168.1.200:4022/udp/239.45.1.37:5140
-#EXTINF:-1 tvg-id="空中课堂高三年级" tvg-name="空中课堂高三年级" group-title="其它频道",空中课堂高三年级
-http://192.168.1.200:4022/udp/239.45.1.39:5140
-#EXTINF:-1 tvg-id="空中课堂高二年级" tvg-name="空中课堂高二年级" group-title="其它频道",空中课堂高二年级
-http://192.168.1.200:4022/udp/239.45.1.38:5140
-#EXTINF:-1 tvg-id="东方购物直播" tvg-name="东方购物直播" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方购物.png" group-title="其它频道",东方购物直播
-http://192.168.1.200:4022/udp/239.45.3.74:5140
-#EXTINF:-1 tvg-id="大购物优选" tvg-name="大购物优选" group-title="其它频道",大购物优选
-http://192.168.1.200:4022/udp/239.45.3.75:5140
-#EXTINF:-1 tvg-id="东方购物优选" tvg-name="东方购物优选" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方购物.png" group-title="其它频道",东方购物优选
-http://192.168.1.200:4022/udp/239.45.1.111:5140
-#EXTINF:-1 tvg-id="东方购物-3" tvg-name="东方购物-3" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方购物.png" group-title="其它频道",东方购物-3
-http://192.168.1.200:4022/udp/239.45.3.207:5140
-#EXTINF:-1 tvg-id="东方购物-4" tvg-name="东方购物-4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方购物.png" group-title="其它频道",东方购物-4
-http://192.168.1.200:4022/udp/239.45.3.208:5140
-#EXTINF:-1 tvg-id="东方购物-5" tvg-name="东方购物-5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方购物.png" group-title="其它频道",东方购物-5
-http://192.168.1.200:4022/udp/239.45.3.253:5140
-#EXTINF:-1 tvg-id="聚鲨环球精选" tvg-name="聚鲨环球精选" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/聚鲨环球精选.png" group-title="其它频道",聚鲨环球精选
-http://192.168.1.200:4022/udp/239.45.3.123:5140
-#EXTINF:-1 tvg-id="央广购物" tvg-name="央广购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央广购物.png" group-title="其它频道",央广购物
-http://192.168.1.200:4022/udp/239.45.3.213:5140
-#EXTINF:-1 tvg-id="家家购物" tvg-name="家家购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/家家购物.png" group-title="其它频道",家家购物
-http://192.168.1.200:4022/udp/239.45.3.179:5140
-#EXTINF:-1 tvg-id="快乐购物" tvg-name="快乐购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/快乐购.png" group-title="其它频道",快乐购物
-http://192.168.1.200:4022/udp/239.45.1.53:5140
-#EXTINF:-1 tvg-id="优购物" tvg-name="优购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/优购物.png" group-title="其它频道",优购物
-http://192.168.1.200:4022/udp/239.45.1.114:5140
-#EXTINF:-1 tvg-id="好享购物" tvg-name="好享购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/好享购物.png" group-title="其它频道",好享购物
-http://192.168.1.200:4022/udp/239.45.1.253:5140
-#EXTINF:-1 tvg-id="中央购物" tvg-name="中央购物" group-title="其它频道",中央购物
-http://192.168.1.200:4022/udp/239.45.3.79:5140
-#EXTINF:-1 tvg-id="家有购物" tvg-name="家有购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/家有购物.png" group-title="其它频道",家有购物
-http://192.168.1.200:4022/udp/239.45.1.43:5140
-#EXTINF:-1 tvg-id="风尚购物" tvg-name="风尚购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/风尚购物.png" group-title="其它频道",风尚购物
-http://192.168.1.200:4022/udp/239.45.1.27:5140
-#EXTINF:-1 tvg-id="中视" tvg-name="中视" tvg-logo="http://kbs17.cn:2232/epg/data/icon/中视.png" group-title="其它频道",中视购物
-http://192.168.1.200:4022/udp/239.45.1.56:5140
-#EXTINF:-1 tvg-id="大恩好物" tvg-name="大恩好物" group-title="其它频道",大恩好物
-http://192.168.1.200:4022/udp/239.45.1.57:5140
+#EXTM3U
+#EXTINF:-1,[001]新闻综合
+http://192.168.1.200:4022/udp/233.18.204.189:5140?fcc=124.75.25.214:7777&t=[001]
+#EXTINF:-1,[002]东方卫视
+http://192.168.1.200:4022/udp/233.18.204.1:5140?fcc=124.75.25.214:7777&t=[002]
+#EXTINF:-1,[003]都市频道
+http://192.168.1.200:4022/udp/233.18.204.2:5140?fcc=124.75.25.214:7777&t=[003]
+#EXTINF:-1,[005]东方影视
+http://192.168.1.200:4022/udp/233.18.204.4:5140?fcc=124.75.25.214:7777&t=[005]
+#EXTINF:-1,[007]第一财经
+http://192.168.1.200:4022/udp/233.18.204.5:5140?fcc=124.75.25.214:7777&t=[007]
+#EXTINF:-1,[008]体育频道
+http://192.168.1.200:4022/udp/233.18.204.6:5140?fcc=124.75.25.214:7777&t=[008]
+#EXTINF:-1,[010]哈哈炫动
+http://192.168.1.200:4022/udp/233.18.204.7:5140?fcc=124.75.25.214:7777&t=[010]
+#EXTINF:-1,[012]东方购物-1
+http://192.168.1.200:4022/udp/233.18.204.9:5140?fcc=124.75.25.214:7777&t=[012]
+#EXTINF:-1,[013]东方购物-2
+http://192.168.1.200:4022/udp/233.18.204.10:5140?fcc=124.75.25.214:7777&t=[013]
+#EXTINF:-1,[016]上海教育
+http://192.168.1.200:4022/udp/233.18.204.11:5140?fcc=124.75.25.214:7777&t=[016]
+#EXTINF:-1,[018]法治天地
+http://192.168.1.200:4022/udp/233.18.204.12:5140?fcc=124.75.25.214:7777&t=[018]
+#EXTINF:-1,[019]游戏风云
+http://192.168.1.200:4022/udp/233.18.204.13:5140?fcc=124.75.25.214:7777&t=[019]
+#EXTINF:-1,[020]金色学堂
+http://192.168.1.200:4022/udp/233.18.204.14:5140?fcc=124.75.25.214:7777&t=[020]
+#EXTINF:-1,[021]央广购物
+http://192.168.1.200:4022/udp/233.18.204.15:5140?fcc=124.75.25.214:7777&t=[021]
+#EXTINF:-1,[022]好享购物
+http://192.168.1.200:4022/udp/233.18.204.36:5140?fcc=124.75.25.214:7777&t=[022]
+#EXTINF:-1,[051]CCTV-1
+http://192.168.1.200:4022/udp/233.18.204.20:5140?fcc=124.75.25.214:7777&t=[051]
+#EXTINF:-1,[052]CCTV-2
+http://192.168.1.200:4022/udp/233.18.204.21:5140?fcc=124.75.25.214:7777&t=[052]
+#EXTINF:-1,[053]CCTV-3
+http://192.168.1.200:4022/udp/233.18.204.22:5140?fcc=124.75.25.214:7777&t=[053]
+#EXTINF:-1,[054]CCTV-4
+http://192.168.1.200:4022/udp/233.18.204.23:5140?fcc=124.75.25.214:7777&t=[054]
+#EXTINF:-1,[055]CCTV-5
+http://192.168.1.200:4022/udp/233.18.204.24:5140?fcc=124.75.25.214:7777&t=[055]
+#EXTINF:-1,[056]CCTV-6
+http://192.168.1.200:4022/udp/233.18.204.25:5140?fcc=124.75.25.214:7777&t=[056]
+#EXTINF:-1,[057]CCTV-7
+http://192.168.1.200:4022/udp/233.18.204.26:5140?fcc=124.75.25.214:7777&t=[057]
+#EXTINF:-1,[058]CCTV-8
+http://192.168.1.200:4022/udp/233.18.204.27:5140?fcc=124.75.25.214:7777&t=[058]
+#EXTINF:-1,[059]CCTV-9
+http://192.168.1.200:4022/udp/233.18.204.40:5140?fcc=124.75.25.214:7777&t=[059]
+#EXTINF:-1,[060]CCTV-10
+http://192.168.1.200:4022/udp/233.18.204.29:5140?fcc=124.75.25.214:7777&t=[060]
+#EXTINF:-1,[061]CCTV-11
+http://192.168.1.200:4022/udp/233.18.204.30:5140?fcc=124.75.25.214:7777&t=[061]
+#EXTINF:-1,[062]CCTV-12
+http://192.168.1.200:4022/udp/233.18.204.31:5140?fcc=124.75.25.214:7777&t=[062]
+#EXTINF:-1,[063]CCTV-13
+http://192.168.1.200:4022/udp/233.18.204.32:5140?fcc=124.75.25.214:7777&t=[063]
+#EXTINF:-1,[064]CCTV-14
+http://192.168.1.200:4022/udp/233.18.204.33:5140?fcc=124.75.25.214:7777&t=[064]
+#EXTINF:-1,[065]CCTV-15
+http://192.168.1.200:4022/udp/233.18.204.34:5140?fcc=124.75.25.214:7777&t=[065]
+#EXTINF:-1,[066]CCTV-17
+http://192.168.1.200:4022/udp/233.18.204.35:5140?fcc=124.75.25.214:7777&t=[066]
+#EXTINF:-1,[067]CGTN
+http://192.168.1.200:4022/udp/233.18.204.28:5140?fcc=124.75.25.214:7777&t=[067]
+#EXTINF:-1,[074]央广购物HD
+http://192.168.1.200:4022/udp/233.18.204.39:5140?fcc=124.75.25.214:7777&t=[074]
+#EXTINF:-1,[075]财富天下
+http://192.168.1.200:4022/udp/233.18.204.41:5140?fcc=124.75.25.214:7777&t=[075]
+#EXTINF:-1,[076]CHC家庭影院HD
+http://192.168.1.200:4022/udp/233.18.204.173:5140?fcc=124.75.25.214:7777&t=[076]
+#EXTINF:-1,[077]CHC动作电影HD
+http://192.168.1.200:4022/udp/233.18.204.174:5140?fcc=124.75.25.214:7777&t=[077]
+#EXTINF:-1,[078]CHC影迷电影HD
+http://192.168.1.200:4022/udp/233.18.204.175:5140?fcc=124.75.25.214:7777&t=[078]
+#EXTINF:-1,[079]CCTV-风云足球HD
+http://192.168.1.200:4022/udp/233.18.204.176:5140?fcc=124.75.25.214:7777&t=[079]
+#EXTINF:-1,[080]CCTV-台球HD
+http://192.168.1.200:4022/udp/233.18.204.177:5140?fcc=124.75.25.214:7777&t=[080]
+#EXTINF:-1,[081]CCTV-兵器科技HD
+http://192.168.1.200:4022/udp/233.18.204.178:5140?fcc=124.75.25.214:7777&t=[081]
+#EXTINF:-1,[082]CCTV-世界地理HD
+http://192.168.1.200:4022/udp/233.18.204.179:5140?fcc=124.75.25.214:7777&t=[082]
+#EXTINF:-1,[083]湖南-快乐垂钓HD
+http://192.168.1.200:4022/udp/233.18.204.42:5140?fcc=124.75.25.214:7777&t=[083]
+#EXTINF:-1,[085]CCTV-女性时尚HD
+http://192.168.1.200:4022/udp/233.18.204.180:5140?fcc=124.75.25.214:7777&t=[085]
+#EXTINF:-1,[086]CCTV-高尔夫网球HD
+http://192.168.1.200:4022/udp/233.18.204.181:5140?fcc=124.75.25.214:7777&t=[086]
+#EXTINF:-1,[087]CCTV-怀旧剧场HD
+http://192.168.1.200:4022/udp/233.18.204.182:5140?fcc=124.75.25.214:7777&t=[087]
+#EXTINF:-1,[088]CCTV-风云剧场HD
+http://192.168.1.200:4022/udp/233.18.204.183:5140?fcc=124.75.25.214:7777&t=[088]
+#EXTINF:-1,[089]CCTV-第一剧场HD
+http://192.168.1.200:4022/udp/233.18.204.184:5140?fcc=124.75.25.214:7777&t=[089]
+#EXTINF:-1,[090]CCTV-风云音乐HD
+http://192.168.1.200:4022/udp/233.18.204.185:5140?fcc=124.75.25.214:7777&t=[090]
+#EXTINF:-1,[091]CCTV-CCTV 文化精品HD
+http://192.168.1.200:4022/udp/233.18.204.186:5140?fcc=124.75.25.214:7777&t=[091]
+#EXTINF:-1,[092]中国教育-早期教育HD
+http://192.168.1.200:4022/udp/233.18.204.187:5140?fcc=124.75.25.214:7777&t=[092]
+#EXTINF:-1,[093]游戏风云HD
+http://192.168.1.200:4022/udp/233.18.204.44:5140?fcc=124.75.25.214:7777&t=[093]
+#EXTINF:-1,[094]生活时尚HD
+http://192.168.1.200:4022/udp/233.18.204.45:5140?fcc=124.75.25.214:7777&t=[094]
+#EXTINF:-1,[096]动漫秀场HD
+http://192.168.1.200:4022/udp/233.18.204.46:5140?fcc=124.75.25.214:7777&t=[096]
+#EXTINF:-1,[097]乐游HD
+http://192.168.1.200:4022/udp/233.18.204.47:5140?fcc=124.75.25.214:7777&t=[097]
+#EXTINF:-1,[098]都市剧场HD
+http://192.168.1.200:4022/udp/233.18.204.48:5140?fcc=124.75.25.214:7777&t=[098]
+#EXTINF:-1,[099]法制天地HD
+http://192.168.1.200:4022/udp/233.18.204.49:5140?fcc=124.75.25.214:7777&t=[099]
+#EXTINF:-1,[100]多彩文体HD
+http://192.168.1.200:4022/udp/233.18.204.50:5140?fcc=124.75.25.214:7777&t=[100]
+#EXTINF:-1,[101]东方卫视HD
+http://192.168.1.200:4022/udp/233.18.204.51:5140?fcc=124.75.25.214:7777&t=[101]
+#EXTINF:-1,[102]CCTV-1HD
+http://192.168.1.200:4022/udp/233.18.204.52:5140?fcc=124.75.25.214:7777&t=[102]
+#EXTINF:-1,[103]都市频道HD
+http://192.168.1.200:4022/udp/233.18.204.53:5140?fcc=124.75.25.214:7777&t=[103]
+#EXTINF:-1,[104]哈哈炫动HD
+http://192.168.1.200:4022/udp/233.18.204.54:5140?fcc=124.75.25.214:7777&t=[104]
+#EXTINF:-1,[105]东方影视HD
+http://192.168.1.200:4022/udp/233.18.204.55:5140?fcc=124.75.25.214:7777&t=[105]
+#EXTINF:-1,[107]新闻综合HD
+http://192.168.1.200:4022/udp/233.18.204.57:5140?fcc=124.75.25.214:7777&t=[107]
+#EXTINF:-1,[108]五星体育HD
+http://192.168.1.200:4022/udp/233.18.204.58:5140?fcc=124.75.25.214:7777&t=[108]
+#EXTINF:-1,[109]第一财经HD
+http://192.168.1.200:4022/udp/233.18.204.59:5140?fcc=124.75.25.214:7777&t=[109]
+#EXTINF:-1,[112]东方购物-1HD
+http://192.168.1.200:4022/udp/233.18.204.61:5140?fcc=124.75.25.214:7777&t=[112]
+#EXTINF:-1,[113]东方购物-2HD
+http://192.168.1.200:4022/udp/233.18.204.62:5140?fcc=124.75.25.214:7777&t=[113]
+#EXTINF:-1,[116]上海教育HD
+http://192.168.1.200:4022/udp/233.18.204.63:5140?fcc=124.75.25.214:7777&t=[116]
+#EXTINF:-1,[118]东方财经HD
+http://192.168.1.200:4022/udp/233.18.204.65:5140?fcc=124.75.25.214:7777&t=[118]
+#EXTINF:-1,[120]金色学堂HD
+http://192.168.1.200:4022/udp/233.18.204.66:5140?fcc=124.75.25.214:7777&t=[120]
+#EXTINF:-1,[123]CCTV-5%2BHD
+http://192.168.1.200:4022/udp/233.18.204.67:5140?fcc=124.75.25.214:7777&t=[123]
+#EXTINF:-1,[124]CCTV-1HD
+http://192.168.1.200:4022/udp/233.18.204.210:5140?fcc=124.75.25.214:7777&t=CCTV1
+#EXTINF:-1,[125]CCTV-2HD
+http://192.168.1.200:4022/udp/233.18.204.68:5140?fcc=124.75.25.214:7777&t=[125]
+#EXTINF:-1,[126]CCTV-3HD
+http://192.168.1.200:4022/udp/233.18.204.69:5140?fcc=124.75.25.214:7777&t=[126]
+#EXTINF:-1,[127]CCTV-4HD
+http://192.168.1.200:4022/udp/233.18.204.70:5140?fcc=124.75.25.214:7777&t=[127]
+#EXTINF:-1,[128]CCTV-5HD
+http://192.168.1.200:4022/udp/233.18.204.71:5140?fcc=124.75.25.214:7777&t=[128]
+#EXTINF:-1,[129]CCTV-6HD
+http://192.168.1.200:4022/udp/233.18.204.72:5140?fcc=124.75.25.214:7777&t=[129]
+#EXTINF:-1,[130]CCTV-7HD
+http://192.168.1.200:4022/udp/233.18.204.73:5140?fcc=124.75.25.214:7777&t=[130]
+#EXTINF:-1,[131]CCTV-8HD
+http://192.168.1.200:4022/udp/233.18.204.74:5140?fcc=124.75.25.214:7777&t=[131]
+#EXTINF:-1,[132]CCTV-9HD
+http://192.168.1.200:4022/udp/233.18.204.75:5140?fcc=124.75.25.214:7777&t=[132]
+#EXTINF:-1,[133]CCTV-10HD
+http://192.168.1.200:4022/udp/233.18.204.76:5140?fcc=124.75.25.214:7777&t=[133]
+#EXTINF:-1,[134]CCTV-11HD
+http://192.168.1.200:4022/udp/233.18.204.77:5140?fcc=124.75.25.214:7777&t=[134]
+#EXTINF:-1,[135]CCTV-12HD
+http://192.168.1.200:4022/udp/233.18.204.78:5140?fcc=124.75.25.214:7777&t=[135]
+#EXTINF:-1,[136]CCTV-13HD
+http://192.168.1.200:4022/udp/233.18.204.79:5140?fcc=124.75.25.214:7777&t=[136]
+#EXTINF:-1,[137]CCTV-14HD
+http://192.168.1.200:4022/udp/233.18.204.80:5140?fcc=124.75.25.214:7777&t=[137]
+#EXTINF:-1,[138]CCTV-15HD
+http://192.168.1.200:4022/udp/233.18.204.81:5140?fcc=124.75.25.214:7777&t=[138]
+#EXTINF:-1,[139]CCTV-16HD
+http://192.168.1.200:4022/udp/233.18.204.82:5140?fcc=124.75.25.214:7777&t=[139]
+#EXTINF:-1,[140]CCTV-17HD
+http://192.168.1.200:4022/udp/233.18.204.83:5140?fcc=124.75.25.214:7777&t=[140]
+#EXTINF:-1,[141]浙江卫视HD
+http://192.168.1.200:4022/udp/233.18.204.84:5140?fcc=124.75.25.214:7777&t=[141]
+#EXTINF:-1,[142]江苏卫视HD
+http://192.168.1.200:4022/udp/233.18.204.85:5140?fcc=124.75.25.214:7777&t=[142]
+#EXTINF:-1,[143]湖南卫视HD
+http://192.168.1.200:4022/udp/233.18.204.86:5140?fcc=124.75.25.214:7777&t=[143]
+#EXTINF:-1,[144]北京卫视HD
+http://192.168.1.200:4022/udp/233.18.204.87:5140?fcc=124.75.25.214:7777&t=[144]
+#EXTINF:-1,[145]广东卫视HD
+http://192.168.1.200:4022/udp/233.18.204.88:5140?fcc=124.75.25.214:7777&t=[145]
+#EXTINF:-1,[146]深圳卫视HD
+http://192.168.1.200:4022/udp/233.18.204.89:5140?fcc=124.75.25.214:7777&t=[146]
+#EXTINF:-1,[147]黑龙江卫视HD
+http://192.168.1.200:4022/udp/233.18.204.90:5140?fcc=124.75.25.214:7777&t=[147]
+#EXTINF:-1,[148]山东卫视HD
+http://192.168.1.200:4022/udp/233.18.204.91:5140?fcc=124.75.25.214:7777&t=[148]
+#EXTINF:-1,[149]湖北卫视HD
+http://192.168.1.200:4022/udp/233.18.204.92:5140?fcc=124.75.25.214:7777&t=[149]
+#EXTINF:-1,[150]安徽卫视HD
+http://192.168.1.200:4022/udp/233.18.204.93:5140?fcc=124.75.25.214:7777&t=[150]
+#EXTINF:-1,[151]东南卫视HD
+http://192.168.1.200:4022/udp/233.18.204.94:5140?fcc=124.75.25.214:7777&t=[151]
+#EXTINF:-1,[152]江西卫视HD
+http://192.168.1.200:4022/udp/233.18.204.95:5140?fcc=124.75.25.214:7777&t=[152]
+#EXTINF:-1,[153]辽宁卫视HD
+http://192.168.1.200:4022/udp/233.18.204.96:5140?fcc=124.75.25.214:7777&t=[153]
+#EXTINF:-1,[154]天津卫视HD
+http://192.168.1.200:4022/udp/233.18.204.97:5140?fcc=124.75.25.214:7777&t=[154]
+#EXTINF:-1,[155]中国教育-1HD
+http://192.168.1.200:4022/udp/233.18.204.98:5140?fcc=124.75.25.214:7777&t=[155]
+#EXTINF:-1,[156]四川卫视HD
+http://192.168.1.200:4022/udp/233.18.204.99:5140?fcc=124.75.25.214:7777&t=[156]
+#EXTINF:-1,[157]重庆卫视HD
+http://192.168.1.200:4022/udp/233.18.204.100:5140?fcc=124.75.25.214:7777&t=[157]
+#EXTINF:-1,[158]贵州卫视HD
+http://192.168.1.200:4022/udp/233.18.204.101:5140?fcc=124.75.25.214:7777&t=[158]
+#EXTINF:-1,[159]海南卫视HD
+http://192.168.1.200:4022/udp/233.18.204.102:5140?fcc=124.75.25.214:7777&t=[159]
+#EXTINF:-1,[160]河北卫视HD
+http://192.168.1.200:4022/udp/233.18.204.103:5140?fcc=124.75.25.214:7777&t=[160]
+#EXTINF:-1,[161]金鹰纪实HD
+http://192.168.1.200:4022/udp/233.18.204.104:5140?fcc=124.75.25.214:7777&t=[161]
+#EXTINF:-1,[162]三沙卫视HD
+http://192.168.1.200:4022/udp/233.18.204.172:5140?fcc=124.75.25.214:7777&t=[162]
+#EXTINF:-1,[163]河南卫视HD
+http://192.168.1.200:4022/udp/233.18.204.105:5140?fcc=124.75.25.214:7777&t=[163]
+#EXTINF:-1,[164]云南卫视HD
+http://192.168.1.200:4022/udp/233.18.204.106:5140?fcc=124.75.25.214:7777&t=[164]
+#EXTINF:-1,[165]广西卫视HD
+http://192.168.1.200:4022/udp/233.18.204.107:5140?fcc=124.75.25.214:7777&t=[165]
+#EXTINF:-1,[166]吉林卫视HD
+http://192.168.1.200:4022/udp/233.18.204.108:5140?fcc=124.75.25.214:7777&t=[166]
+#EXTINF:-1,[167]卡酷少儿HD
+http://192.168.1.200:4022/udp/233.18.204.109:5140?fcc=124.75.25.214:7777&t=[167]
+#EXTINF:-1,[168]甘肃卫视HD
+http://192.168.1.200:4022/udp/233.18.204.110:5140?fcc=124.75.25.214:7777&t=[168]
+#EXTINF:-1,[169]中国教育-4HD
+http://192.168.1.200:4022/udp/233.18.204.111:5140?fcc=124.75.25.214:7777&t=[169]
+#EXTINF:-1,[170]青海卫视HD
+http://192.168.1.200:4022/udp/233.18.204.112:5140?fcc=124.75.25.214:7777&t=[170]
+#EXTINF:-1,[171]金鹰卡通HD
+http://192.168.1.200:4022/udp/233.18.204.113:5140?fcc=124.75.25.214:7777&t=[171]
+#EXTINF:-1,[172]山西卫视HD
+http://192.168.1.200:4022/udp/233.18.204.211:5140?fcc=124.75.25.214:7777&t=[172]
+#EXTINF:-1,[173]内蒙古卫视HD
+http://192.168.1.200:4022/udp/233.18.204.217:5140?fcc=124.75.25.214:7777&t=[173]
+#EXTINF:-1,[174]新疆卫视HD
+http://192.168.1.200:4022/udp/233.18.204.220:5140?fcc=124.75.25.214:7777&t=[174]
+#EXTINF:-1,[175]兵团卫视HD
+http://192.168.1.200:4022/udp/233.18.204.221:5140?fcc=124.75.25.214:7777&t=[175]
+#EXTINF:-1,[176]西藏卫视HD
+http://192.168.1.200:4022/udp/233.18.204.222:5140?fcc=124.75.25.214:7777&t=[176]
+#EXTINF:-1,[177]陕西卫视HD
+http://192.168.1.200:4022/udp/233.18.204.223:5140?fcc=124.75.25.214:7777&t=[177]
+#EXTINF:-1,[178]宁夏卫视HD
+http://192.168.1.200:4022/udp/233.18.204.230:5140?fcc=124.75.25.214:7777&t=[178]
+#EXTINF:-1,[197]财富天下HD
+http://192.168.1.200:4022/udp/233.18.204.231:5140?fcc=124.75.25.214:7777&t=[197]
+#EXTINF:-1,[198]高清导视频道
+http://192.168.1.200:4022/udp/233.18.204.116:5140?fcc=124.75.25.214:7777&t=[198]
+#EXTINF:-1,[201]宁夏卫视
+http://192.168.1.200:4022/udp/233.18.204.117:5140?fcc=124.75.25.214:7777&t=[201]
+#EXTINF:-1,[202]北京卫视
+http://192.168.1.200:4022/udp/233.18.204.118:5140?fcc=124.75.25.214:7777&t=[202]
+#EXTINF:-1,[203]湖南卫视
+http://192.168.1.200:4022/udp/233.18.204.119:5140?fcc=124.75.25.214:7777&t=[203]
+#EXTINF:-1,[204]江苏卫视
+http://192.168.1.200:4022/udp/233.18.204.120:5140?fcc=124.75.25.214:7777&t=[204]
+#EXTINF:-1,[205]浙江卫视
+http://192.168.1.200:4022/udp/233.18.204.121:5140?fcc=124.75.25.214:7777&t=[205]
+#EXTINF:-1,[206]海南卫视
+http://192.168.1.200:4022/udp/233.18.204.122:5140?fcc=124.75.25.214:7777&t=[206]
+#EXTINF:-1,[207]广西卫视
+http://192.168.1.200:4022/udp/233.18.204.123:5140?fcc=124.75.25.214:7777&t=[207]
+#EXTINF:-1,[208]四川卫视
+http://192.168.1.200:4022/udp/233.18.204.124:5140?fcc=124.75.25.214:7777&t=[208]
+#EXTINF:-1,[209]山东卫视
+http://192.168.1.200:4022/udp/233.18.204.125:5140?fcc=124.75.25.214:7777&t=[209]
+#EXTINF:-1,[210]辽宁卫视
+http://192.168.1.200:4022/udp/233.18.204.126:5140?fcc=124.75.25.214:7777&t=[210]
+#EXTINF:-1,[211]安徽卫视
+http://192.168.1.200:4022/udp/233.18.204.127:5140?fcc=124.75.25.214:7777&t=[211]
+#EXTINF:-1,[212]东南卫视
+http://192.168.1.200:4022/udp/233.18.204.128:5140?fcc=124.75.25.214:7777&t=[212]
+#EXTINF:-1,[214]天津卫视
+http://192.168.1.200:4022/udp/233.18.204.129:5140?fcc=124.75.25.214:7777&t=[214]
+#EXTINF:-1,[215]江西卫视
+http://192.168.1.200:4022/udp/233.18.204.130:5140?fcc=124.75.25.214:7777&t=[215]
+#EXTINF:-1,[216]吉林卫视
+http://192.168.1.200:4022/udp/233.18.204.131:5140?fcc=124.75.25.214:7777&t=[216]
+#EXTINF:-1,[217]山西卫视
+http://192.168.1.200:4022/udp/233.18.204.132:5140?fcc=124.75.25.214:7777&t=[217]
+#EXTINF:-1,[218]青海卫视
+http://192.168.1.200:4022/udp/233.18.204.133:5140?fcc=124.75.25.214:7777&t=[218]
+#EXTINF:-1,[219]西藏卫视
+http://192.168.1.200:4022/udp/233.18.204.134:5140?fcc=124.75.25.214:7777&t=[219]
+#EXTINF:-1,[220]陕西卫视
+http://192.168.1.200:4022/udp/233.18.204.135:5140?fcc=124.75.25.214:7777&t=[220]
+#EXTINF:-1,[221]云南卫视
+http://192.168.1.200:4022/udp/233.18.204.136:5140?fcc=124.75.25.214:7777&t=[221]
+#EXTINF:-1,[222]甘肃卫视
+http://192.168.1.200:4022/udp/233.18.204.137:5140?fcc=124.75.25.214:7777&t=[222]
+#EXTINF:-1,[223]广东卫视
+http://192.168.1.200:4022/udp/233.18.204.138:5140?fcc=124.75.25.214:7777&t=[223]
+#EXTINF:-1,[224]黑龙江卫视
+http://192.168.1.200:4022/udp/233.18.204.139:5140?fcc=124.75.25.214:7777&t=[224]
+#EXTINF:-1,[225]河北卫视
+http://192.168.1.200:4022/udp/233.18.204.140:5140?fcc=124.75.25.214:7777&t=[225]
+#EXTINF:-1,[226]内蒙古卫视
+http://192.168.1.200:4022/udp/233.18.204.141:5140?fcc=124.75.25.214:7777&t=[226]
+#EXTINF:-1,[227]湖北卫视
+http://192.168.1.200:4022/udp/233.18.204.142:5140?fcc=124.75.25.214:7777&t=[227]
+#EXTINF:-1,[228]重庆卫视
+http://192.168.1.200:4022/udp/233.18.204.143:5140?fcc=124.75.25.214:7777&t=[228]
+#EXTINF:-1,[229]贵州卫视
+http://192.168.1.200:4022/udp/233.18.204.144:5140?fcc=124.75.25.214:7777&t=[229]
+#EXTINF:-1,[230]河南卫视
+http://192.168.1.200:4022/udp/233.18.204.145:5140?fcc=124.75.25.214:7777&t=[230]
+#EXTINF:-1,[231]深圳卫视
+http://192.168.1.200:4022/udp/233.18.204.146:5140?fcc=124.75.25.214:7777&t=[231]
+#EXTINF:-1,[232]新疆卫视
+http://192.168.1.200:4022/udp/233.18.204.147:5140?fcc=124.75.25.214:7777&t=[232]
+#EXTINF:-1,[233]兵团卫视
+http://192.168.1.200:4022/udp/233.18.204.148:5140?fcc=124.75.25.214:7777&t=[233]
+#EXTINF:-1,[234]三沙卫视
+http://192.168.1.200:4022/udp/233.18.204.149:5140?fcc=124.75.25.214:7777&t=[234]
+#EXTINF:-1,[235]金鹰卡通
+http://192.168.1.200:4022/udp/233.18.204.150:5140?fcc=124.75.25.214:7777&t=[235]
+#EXTINF:-1,[236]嘉佳卡通
+http://192.168.1.200:4022/udp/233.18.204.151:5140?fcc=124.75.25.214:7777&t=[236]
+#EXTINF:-1,[237]卡酷卡通
+http://192.168.1.200:4022/udp/233.18.204.152:5140?fcc=124.75.25.214:7777&t=[237]
+#EXTINF:-1,[238]中国教育-1
+http://192.168.1.200:4022/udp/233.18.204.153:5140?fcc=124.75.25.214:7777&t=[238]
+#EXTINF:-1,[239]中国教育-2
+http://192.168.1.200:4022/udp/233.18.204.154:5140?fcc=124.75.25.214:7777&t=[239]
+#EXTINF:-1,[243]延边卫视
+http://192.168.1.200:4022/udp/233.18.204.155:5140?fcc=124.75.25.214:7777&t=[243]
+#EXTINF:-1,[350]家庭理财
+http://192.168.1.200:4022/udp/233.18.204.157:5140?fcc=124.75.25.214:7777&t=[350]
+#EXTINF:-1,[124]CCTV-4K_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.204:5140?fcc=124.75.25.214:7777&t=[124]
+#EXTINF:-1,[124]CCTV-4K_4K
+http://192.168.1.200:4022/udp/233.18.204.188:5140?fcc=124.75.25.214:7777&t=[124]
+#EXTINF:-1,[139]CCTV-16_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.215:5140?fcc=124.75.25.214:7777&t=[139]
+#EXTINF:-1,[139]CCTV-16_4K
+http://192.168.1.200:4022/udp/233.18.204.114:5140?fcc=124.75.25.214:7777&t=[139]
+#EXTINF:-1,[601]东方卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.224:5140?fcc=124.75.25.214:7777&t=[601]
+#EXTINF:-1,[641]浙江卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.229:5140?fcc=124.75.25.214:7777&t=[641]
+#EXTINF:-1,[642]江苏卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.226:5140?fcc=124.75.25.214:7777&t=[642]
+#EXTINF:-1,[643]湖南卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.227:5140?fcc=124.75.25.214:7777&t=[643]
+#EXTINF:-1,[644]北京卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.209:5140?fcc=124.75.25.214:7777&t=[644]
+#EXTINF:-1,[645]广东卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.218:5140?fcc=124.75.25.214:7777&t=[645]
+#EXTINF:-1,[646]深圳卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.219:5140?fcc=124.75.25.214:7777&t=[646]
+#EXTINF:-1,[647]山东卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.228:5140?fcc=124.75.25.214:7777&t=[647]
+#EXTINF:-1,[656]四川卫视_4K_50FPS
+http://192.168.1.200:4022/udp/233.18.204.225:5140?fcc=124.75.25.214:7777&t=[656]
+#EXTINF:-1,多彩文体_4K
+http://192.168.1.200:4022/udp/233.18.204.115:5140?fcc=124.75.25.214:7777&t=DCWT
+#EXTINF:-1,测试信号
+http://192.168.1.200:4022/udp/233.18.204.202:5140?fcc=124.75.25.214:7777&t=TEST
+#EXTINF:-1,测试信号
+http://192.168.1.200:4022/udp/233.18.204.203:5140?fcc=124.75.25.214:7777&t=TEST
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.158:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.159:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.160:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.161:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.162:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.163:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTVLive
+http://192.168.1.200:4022/udp/233.18.204.164:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.165:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,晴彩竞技
+http://192.168.1.200:4022/udp/233.18.204.166:5140?fcc=124.75.25.214:7777&t=QCJJ
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.167:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号
+http://192.168.1.200:4022/udp/233.18.204.168:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号_电影_4K
+http://192.168.1.200:4022/udp/233.18.204.169:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号_地理_4K
+http://192.168.1.200:4022/udp/233.18.204.170:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,BesTV测试信号_卡通_4K
+http://192.168.1.200:4022/udp/233.18.204.171:5140?fcc=124.75.25.214:7777&t=BesTV
+#EXTINF:-1,信号中断
+http://192.168.1.200:4022/udp/233.18.204.216:5140?fcc=124.75.25.214:7777&t=NOSIG
+#EXTINF:-1,信号中断
+http://192.168.1.200:4022/udp/233.18.204.208:5140?fcc=124.75.25.214:7777&t=NOSIG
+#EXTINF:-1,信号中断
+http://192.168.1.200:4022/udp/233.18.204.201:5140?fcc=124.75.25.214:7777&t=NOSIG
